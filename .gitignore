@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.csv
+!submission/answer.csv
+*.zip
+*.tsv
+*.local.jsonl
+.env
+*.local.txt
